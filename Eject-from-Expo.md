@@ -25,10 +25,4 @@ Adding entry point...
 Added new entry points!
 ```
 
-Step 2: General failure seen after detaching:  `Failed to load the bundle` (You dont have to se
-
-`watchman watch-del-all`
-
-`rm -rf node_modules & yarn install`
-
-`npm start -- --reset -cache`
+If noticed any issues, this link has possible solutions: https://github.com/react-native-training/react-native-elements/issues/620
